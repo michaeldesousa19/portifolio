@@ -1,0 +1,192 @@
+export type Locale = "pt" | "es" | "en";
+
+export interface ProjectCopy {
+  title: string;
+  category: string;
+  description: string;
+  features: string[];
+  explain: string;
+}
+
+export interface Dictionary {
+  meta: {
+    title: string;
+    description: string;
+  };
+  nav: {
+    home: string;
+    about: string;
+    projects: string;
+    skills: string;
+    contact: string;
+    skip: string;
+    openMenu: string;
+    closeMenu: string;
+    primary: string;
+    language: string;
+  };
+  hero: {
+    available: string;
+    hello: string;
+    title: string;
+    description: string;
+    viewProjects: string;
+    contact: string;
+    phrases: string[];
+    stats: Array<{ index: string; label: string; description: string }>;
+  };
+  terminal: {
+    header: string;
+    live: string;
+    readyLine: string;
+    lines: string[];
+  };
+  about: {
+    title: string;
+    subtitle: string;
+    hello: string;
+    p1: string;
+    p2: string;
+    interests: string[];
+    role: string;
+    studying: string;
+    whoami: string;
+    focus: string;
+  };
+  skills: {
+    title: string;
+    subtitle: string;
+    groups: Record<string, { title: string; items: Record<string, string> }>;
+  };
+  projects: {
+    title: string;
+    subtitle: string;
+    view: string;
+    github: string;
+    liveDemo: string;
+    description: string;
+    features: string;
+    technologies: string;
+    close: string;
+    closeAria: string;
+    preview: string;
+    demo: {
+      live: string;
+      known: string;
+      unknown: string;
+      score: string;
+      risk: string;
+      protected: string;
+      threats: string;
+      available: string;
+      taken: string;
+      scanning: string;
+      findings: string;
+      interactive: string;
+      analyze: string;
+      analyzing: string;
+      scan: string;
+      generate: string;
+      check: string;
+      high: string;
+      mid: string;
+      low: string;
+      events: string;
+      cameras: string;
+      people: string;
+      register: string;
+      registered: string;
+      factors: string;
+      samples: string;
+      pastePlaceholder: string;
+      pix: string;
+      boleto: string;
+      pdf: string;
+      email: string;
+      processes: string;
+      quarantine: string;
+      isolate: string;
+      restore: string;
+      realtime: string;
+      scanDone: string;
+      threatsFound: string;
+      clean: string;
+      blockedToday: string;
+      usernamePlaceholder: string;
+      length: string;
+      letters: string;
+      digits: string;
+      underscore: string;
+      targetPlaceholder: string;
+      headers: string;
+      ssl: string;
+      paths: string;
+      stack: string;
+      overview: string;
+      report: string;
+      critical: string;
+      warning: string;
+      info: string;
+      ok: string;
+      confidence: string;
+      emptyQuarantine: string;
+      protectionOn: string;
+      protectionOff: string;
+      copyReport: string;
+      copied: string;
+      attention: string;
+      today: string;
+      match: string;
+      noMatch: string;
+      samplePixOk: string;
+      samplePixBad: string;
+      sampleBoleto: string;
+      sampleEmail: string;
+      graph: string;
+      origin: string;
+      key: string;
+      bank: string;
+      addUnknown: string;
+      lastSeen: string;
+      online: string;
+      idle: string;
+      startScan: string;
+      scanningTarget: string;
+      noFindings: string;
+      generateHint: string;
+      checkHint: string;
+    };
+    items: Record<string, ProjectCopy>;
+  };
+  journey: {
+    title: string;
+    subtitle: string;
+    items: Record<string, { title: string; description: string }>;
+  };
+  certs: {
+    title: string;
+    subtitle: string;
+    view: string;
+    items: Record<string, { name: string; institution: string }>;
+  };
+  contact: {
+    title: string;
+    subtitle: string;
+    heading: string;
+    hint: string;
+    name: string;
+    email: string;
+    message: string;
+    send: string;
+    sending: string;
+    success: string;
+    error: string;
+    nameError: string;
+    emailError: string;
+    messageError: string;
+    socials: Record<string, string>;
+  };
+  footer: {
+    line: string;
+  };
+}

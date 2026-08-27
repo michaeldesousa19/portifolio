@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#040014"/>
+  <rect x="220" y="150" width="1160" height="600" rx="24" fill="#0a071c" stroke="#6366f155"/>
+  <rect x="220" y="150" width="1160" height="58" fill="#120c2a"/>
+  <text x="260" y="188" font-family="Consolas, monospace" font-size="20" fill="#94a3b8">forge — local toolkit</text>
+  <text x="280" y="280" font-family="Consolas, monospace" font-size="28" fill="#a855f7">$</text>
+  <text x="320" y="280" font-family="Consolas, monospace" font-size="28" fill="#e2e8f0">forge init workspace</text>
+  <text x="320" y="340" font-family="Consolas, monospace" font-size="24" fill="#67e8f9">created src/, checks, release hooks</text>
+  <text x="280" y="410" font-family="Consolas, monospace" font-size="28" fill="#a855f7">$</text>
+  <rect x="320" y="388" width="14" height="28" fill="#c4b5fd"/>
+</svg>
