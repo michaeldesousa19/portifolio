@@ -1,6 +1,7 @@
 import { Award } from "lucide-react";
 import { certifications } from "../data/certifications";
 import { useLanguage } from "../i18n/LanguageProvider";
+import { withBase } from "../lib/paths";
 import { Reveal } from "./Reveal";
 import { SectionHeading } from "./SectionHeading";
 
@@ -25,7 +26,7 @@ export function Certifications() {
                 <p className="mt-1 text-xs uppercase tracking-wider text-slate-500">{cert.date}</p>
                 {cert.url ? (
                   <a
-                    href={cert.url}
+                    href={withBase(cert.url)}
                     target="_blank"
                     rel="noreferrer"
                     className="mt-auto inline-flex pt-5 text-sm text-blue-300 hover:text-white"

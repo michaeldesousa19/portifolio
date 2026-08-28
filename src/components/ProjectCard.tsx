@@ -1,5 +1,6 @@
 import { ArrowRight } from "lucide-react";
 import { useLanguage } from "../i18n/LanguageProvider";
+import { withBase } from "../lib/paths";
 import type { Project } from "../types";
 import { ProjectPreview } from "./ProjectPreview";
 
@@ -16,7 +17,7 @@ export function ProjectCard({ project, onOpen }: ProjectCardProps) {
       <div className="glass overflow-hidden rounded-[16px] transition duration-300 group-hover:-translate-y-1.5 group-hover:border-blue-400/50 group-hover:shadow-[0_0_36px_rgba(37,99,235,0.16)]">
         <div className="relative overflow-hidden">
           <img
-            src={project.image}
+            src={withBase(project.image)}
             alt=""
             className="aspect-[16/9] w-full object-cover transition duration-500 group-hover:scale-105"
           />
