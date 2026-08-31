@@ -125,7 +125,7 @@ export const en: Dictionary = {
   projects: {
     title: "Featured Projects",
     subtitle: "Some things I've built.",
-    view: "View Project",
+    view: "View Demo",
     github: "GitHub",
     liveDemo: "Live Demo",
     description: "The system",
@@ -313,7 +313,7 @@ export const en: Dictionary = {
     title: "Let's Work Together",
     subtitle: "Have an idea? Let's build something.",
     heading: "Contact",
-    hint: "Prefer another channel? Reach me by email, WhatsApp, or Instagram.",
+    hint: "Prefer another channel? Reach me by email, WhatsApp, or GitHub.",
     name: "Name",
     email: "Email",
     message: "Message",
@@ -326,8 +326,8 @@ export const en: Dictionary = {
     messageError: "Write at least 12 characters.",
     socials: {
       email: "Email",
+      github: "GitHub",
       phone: "WhatsApp",
-      instagram: "Instagram",
     },
   },
   footer: {

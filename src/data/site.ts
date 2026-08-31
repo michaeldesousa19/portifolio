@@ -9,14 +9,14 @@ export const site = {
       handle: "michaeldesousa250@gmail.com",
     },
     {
-      id: "phone",
-      href: "https://wa.me/5548998058034",
-      handle: "+55 48 99805-8034",
+      id: "github",
+      href: "https://github.com/michaeldesousa19",
+      handle: "@michaeldesousa19",
     },
     {
-      id: "instagram",
-      href: "https://instagram.com/_zxmkxz_",
-      handle: "@_zxmkxz_",
+      id: "phone",
+      href: "https://wa.me/5548999698267",
+      handle: "+55 48 99969-8267",
     },
   ],
 } as const;

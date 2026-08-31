@@ -1,10 +1,10 @@
-import { Instagram, Mail, Phone } from "lucide-react";
+import { Github, Mail, Phone } from "lucide-react";
 import { site } from "../data/site";
 import { useLanguage } from "../i18n/LanguageProvider";
 
 export function Footer() {
   const { t } = useLanguage();
-  const instagram = site.socials.find((item) => item.id === "instagram");
+  const github = site.socials.find((item) => item.id === "github");
   const phone = site.socials.find((item) => item.id === "phone");
 
   return (
@@ -22,6 +22,17 @@ export function Footer() {
           >
             <Mail className="h-4 w-4" />
           </a>
+          {github ? (
+            <a
+              href={github.href}
+              target="_blank"
+              rel="noreferrer"
+              aria-label={t.contact.socials.github}
+              className="rounded-xl border border-white/10 p-2 text-slate-400 hover:text-white"
+            >
+              <Github className="h-4 w-4" />
+            </a>
+          ) : null}
           {phone ? (
             <a
               href={phone.href}
@@ -31,17 +42,6 @@ export function Footer() {
               className="rounded-xl border border-white/10 p-2 text-slate-400 hover:text-white"
             >
               <Phone className="h-4 w-4" />
-            </a>
-          ) : null}
-          {instagram ? (
-            <a
-              href={instagram.href}
-              target="_blank"
-              rel="noreferrer"
-              aria-label={t.contact.socials.instagram}
-              className="rounded-xl border border-white/10 p-2 text-slate-400 hover:text-white"
-            >
-              <Instagram className="h-4 w-4" />
             </a>
           ) : null}
         </div>

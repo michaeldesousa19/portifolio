@@ -1,4 +1,4 @@
-import { Instagram, LoaderCircle, Mail, MessageSquare, Phone, Send, User } from "lucide-react";
+import { Github, LoaderCircle, Mail, MessageSquare, Phone, Send, User } from "lucide-react";
 import { type FormEvent, useMemo, useState } from "react";
 import { site } from "../data/site";
 import { useLanguage } from "../i18n/LanguageProvider";
@@ -9,7 +9,7 @@ import { SectionHeading } from "./SectionHeading";
 const iconMap = {
   email: Mail,
   phone: Phone,
-  instagram: Instagram,
+  github: Github,
 };
 
 type FormState = "idle" | "loading" | "success" | "error";

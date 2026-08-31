@@ -1,4 +1,4 @@
-import { ArrowUpRight, Instagram, Mail, Phone, Sparkles } from "lucide-react";
+import { ArrowUpRight, Github, Mail, Phone, Sparkles } from "lucide-react";
 import { useEffect, useState } from "react";
 import { site } from "../data/site";
 import { usePrefersReducedMotion } from "../hooks/usePrefersReducedMotion";
@@ -7,9 +7,9 @@ import { HeroTerminal } from "./HeroTerminal";
 import { Reveal } from "./Reveal";
 
 const socialIcons = {
-  instagram: Instagram,
   email: Mail,
   phone: Phone,
+  github: Github,
 };
 
 export function Hero() {
